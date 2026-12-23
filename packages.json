@@ -1,0 +1,437 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-23",
+  "catalog_commit": "89dc04e32086ebe423a2d5f03b3b09ad699cf2ec",
+  "packages": [
+    {
+      "name": "@pqblocks/aq-cbom-ccf",
+      "ecosystem": "npm",
+      "version": "0.1.0",
+      "area": "Conformance",
+      "description": "Check a cryptographic bill of materials against the Applied Quantum profile.",
+      "repository": "https://github.com/PQBlocks/aq-cbom-ccf",
+      "registry": "https://www.npmjs.com/package/@pqblocks/aq-cbom-ccf",
+      "docs": "https://pqblocks.github.io/packages/aq-cbom-ccf/"
+    },
+    {
+      "name": "@pqblocks/browser-pqc-verifier",
+      "ecosystem": "npm",
+      "version": "0.1.0",
+      "area": "Conformance",
+      "description": "Inspect post-quantum certificates and chains in JavaScript.",
+      "repository": "https://github.com/PQBlocks/browser-pqc-verifier",
+      "registry": "https://www.npmjs.com/package/@pqblocks/browser-pqc-verifier",
+      "docs": "https://pqblocks.github.io/packages/browser-pqc-verifier/"
+    },
+    {
+      "name": "@pqblocks/pqc-acvp-runner",
+      "ecosystem": "npm",
+      "version": "1.0.0",
+      "area": "Conformance",
+      "description": "Run ML-KEM and ML-DSA test vectors in Node.js.",
+      "repository": "https://github.com/PQBlocks/pqc-acvp-runner",
+      "registry": "https://www.npmjs.com/package/@pqblocks/pqc-acvp-runner",
+      "docs": "https://pqblocks.github.io/packages/pqc-acvp-runner/"
+    },
+    {
+      "name": "pqblocks-acvp",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Conformance",
+      "description": "Compare ML-KEM and ML-DSA results across implementations using ACVP vectors.",
+      "repository": "https://github.com/PQBlocks/acvp-conformance",
+      "registry": "https://pypi.org/project/pqblocks-acvp/",
+      "docs": "https://pqblocks.github.io/packages/acvp/"
+    },
+    {
+      "name": "pqblocks-cbom-ccf",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Conformance",
+      "description": "Check CycloneDX cryptographic inventory conformance.",
+      "repository": "https://github.com/PQBlocks/cbom-ccf",
+      "registry": "https://pypi.org/project/pqblocks-cbom-ccf/",
+      "docs": "https://pqblocks.github.io/packages/cbom-ccf/"
+    },
+    {
+      "name": "pqblocks-fips-check",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Conformance",
+      "description": "Check ML-KEM and ML-DSA boundary conditions and hybrid key exchange.",
+      "repository": "https://github.com/PQBlocks/fips-boundary-validator",
+      "registry": "https://pypi.org/project/pqblocks-fips-check/",
+      "docs": "https://pqblocks.github.io/packages/fips-check/"
+    },
+    {
+      "name": "pqblocks-csr-pop",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Interoperability",
+      "description": "Build certificate requests with ML-KEM proof of possession.",
+      "repository": "https://github.com/PQBlocks/mlkem-csr-pop",
+      "registry": "https://pypi.org/project/pqblocks-csr-pop/",
+      "docs": "https://pqblocks.github.io/packages/csr-pop/"
+    },
+    {
+      "name": "pqblocks-jwe",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Interoperability",
+      "description": "Encode and parse a hybrid JWE representation.",
+      "repository": "https://github.com/PQBlocks/hybrid-jwe",
+      "registry": "https://pypi.org/project/pqblocks-jwe/",
+      "docs": "https://pqblocks.github.io/packages/jwe/"
+    },
+    {
+      "name": "pqblocks-openpgp",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Interoperability",
+      "description": "Work with post-quantum OpenPGP messages.",
+      "repository": "https://github.com/PQBlocks/openpgp",
+      "registry": "https://pypi.org/project/pqblocks-openpgp/",
+      "docs": "https://pqblocks.github.io/packages/openpgp/"
+    },
+    {
+      "name": "pqblocks-tls",
+      "ecosystem": "python",
+      "version": "0.2.0",
+      "area": "Interoperability",
+      "description": "Test hybrid TLS handshake formats in a controlled development environment.",
+      "repository": "https://github.com/PQBlocks/tls-hybrid-fuzzer",
+      "registry": "https://pypi.org/project/pqblocks-tls/",
+      "docs": "https://pqblocks.github.io/packages/tls/"
+    },
+    {
+      "name": "pqblocks-tls-interop",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Interoperability",
+      "description": "Inspect hybrid TLS negotiation up to ServerHello.",
+      "repository": "https://github.com/PQBlocks/tls-hybrid-interop",
+      "registry": "https://pypi.org/project/pqblocks-tls-interop/",
+      "docs": "https://pqblocks.github.io/packages/tls-interop/"
+    },
+    {
+      "name": "pqblocks-wire",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Interoperability",
+      "description": "Encode and parse PQBlocks length-prefixed cryptographic frames.",
+      "repository": "https://github.com/PQBlocks/pqc-wireformat",
+      "registry": "https://pypi.org/project/pqblocks-wire/",
+      "docs": "https://pqblocks.github.io/packages/wire/"
+    },
+    {
+      "name": "@pqblocks/cnsa2-cbom-auditor",
+      "ecosystem": "npm",
+      "version": "0.1.0",
+      "area": "Migration & readiness",
+      "description": "Generate and compare cryptographic inventories against CNSA 2.0 policy.",
+      "repository": "https://github.com/PQBlocks/cnsa2-cbom-auditor",
+      "registry": "https://www.npmjs.com/package/@pqblocks/cnsa2-cbom-auditor",
+      "docs": "https://pqblocks.github.io/packages/cnsa2-cbom-auditor/"
+    },
+    {
+      "name": "@pqblocks/cnsa2-pki-auditor",
+      "ecosystem": "npm",
+      "version": "0.1.0",
+      "area": "Migration & readiness",
+      "description": "Review an X.509 certificate estate against CNSA 2.0 policy.",
+      "repository": "https://github.com/PQBlocks/cnsa2-pki-auditor",
+      "registry": "https://www.npmjs.com/package/@pqblocks/cnsa2-pki-auditor",
+      "docs": "https://pqblocks.github.io/packages/cnsa2-pki-auditor/"
+    },
+    {
+      "name": "@pqblocks/pqc-compat-registry",
+      "ecosystem": "npm",
+      "version": "1.0.0",
+      "area": "Migration & readiness",
+      "description": "Look up algorithm identifiers and parameter sizes.",
+      "repository": "https://github.com/PQBlocks/pqc-compat-registry",
+      "registry": "https://www.npmjs.com/package/@pqblocks/pqc-compat-registry",
+      "docs": "https://pqblocks.github.io/packages/pqc-compat-registry/"
+    },
+    {
+      "name": "pqblocks-agility",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Migration & readiness",
+      "description": "Track cryptographic agility and inventory changes in CI.",
+      "repository": "https://github.com/PQBlocks/crypto-agility",
+      "registry": "https://pypi.org/project/pqblocks-agility/",
+      "docs": "https://pqblocks.github.io/packages/agility/"
+    },
+    {
+      "name": "pqblocks-binary-cbom",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Migration & readiness",
+      "description": "Build a cryptographic inventory from binary artifacts.",
+      "repository": "https://github.com/PQBlocks/binary-deadline-cbom",
+      "registry": "https://pypi.org/project/pqblocks-binary-cbom/",
+      "docs": "https://pqblocks.github.io/packages/binary-cbom/"
+    },
+    {
+      "name": "pqblocks-cbom",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Migration & readiness",
+      "description": "Enrich CycloneDX inventories with cryptographic metadata.",
+      "repository": "https://github.com/PQBlocks/cbom-enricher",
+      "registry": "https://pypi.org/project/pqblocks-cbom/",
+      "docs": "https://pqblocks.github.io/packages/cbom/"
+    },
+    {
+      "name": "pqblocks-cnsa-evidence",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Migration & readiness",
+      "description": "Prepare migration evidence from inventories and build lockfiles.",
+      "repository": "https://github.com/PQBlocks/cnsa-evidence-pack",
+      "registry": "https://pypi.org/project/pqblocks-cnsa-evidence/",
+      "docs": "https://pqblocks.github.io/packages/cnsa-evidence/"
+    },
+    {
+      "name": "pqblocks-crypto-deprecation",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Migration & readiness",
+      "description": "Look up algorithm transition dates and their cited guidance.",
+      "repository": "https://github.com/PQBlocks/crypto-deprecation",
+      "registry": "https://pypi.org/project/pqblocks-crypto-deprecation/",
+      "docs": "https://pqblocks.github.io/packages/crypto-deprecation/"
+    },
+    {
+      "name": "pqblocks-jwe-audit",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Migration & readiness",
+      "description": "Check JWE algorithms and parameters against policy.",
+      "repository": "https://github.com/PQBlocks/jwe-policy-auditor",
+      "registry": "https://pypi.org/project/pqblocks-jwe-audit/",
+      "docs": "https://pqblocks.github.io/packages/jwe-audit/"
+    },
+    {
+      "name": "pqblocks-lint",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Migration & readiness",
+      "description": "Trace selected cryptographic operations in Python source.",
+      "repository": "https://github.com/PQBlocks/pqc-lint",
+      "registry": "https://pypi.org/project/pqblocks-lint/",
+      "docs": "https://pqblocks.github.io/packages/lint/"
+    },
+    {
+      "name": "pqblocks-policy",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Migration & readiness",
+      "description": "Evaluate assets and inventories against a policy profile.",
+      "repository": "https://github.com/PQBlocks/crypto-policy-engine",
+      "registry": "https://pypi.org/project/pqblocks-policy/",
+      "docs": "https://pqblocks.github.io/packages/policy/"
+    },
+    {
+      "name": "pqblocks-scan",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Migration & readiness",
+      "description": "Inventory cryptography in source code and produce CBOM and SARIF reports.",
+      "repository": "https://github.com/PQBlocks/cbom-scanner",
+      "registry": "https://pypi.org/project/pqblocks-scan/",
+      "docs": "https://pqblocks.github.io/packages/scan/"
+    },
+    {
+      "name": "pqblocks-core",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "PQ cryptography",
+      "description": "Access the hybrid cryptography SDK and its C libraries.",
+      "repository": "https://github.com/PQBlocks/hybrid-sdk",
+      "registry": "https://pypi.org/project/pqblocks-core/",
+      "docs": "https://pqblocks.github.io/packages/core/"
+    },
+    {
+      "name": "pqblocks-ct-verify",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "PQ cryptography",
+      "description": "Work with Certificate Transparency timestamps and ML-DSA.",
+      "repository": "https://github.com/PQBlocks/ct-verify",
+      "registry": "https://pypi.org/project/pqblocks-ct-verify/",
+      "docs": "https://pqblocks.github.io/packages/ct-verify/"
+    },
+    {
+      "name": "pqblocks-files",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "PQ cryptography",
+      "description": "Encrypt files using hybrid key establishment and authenticated chunks.",
+      "repository": "https://github.com/PQBlocks/hybrid-file-encryption",
+      "registry": "https://pypi.org/project/pqblocks-files/",
+      "docs": "https://pqblocks.github.io/packages/files/"
+    },
+    {
+      "name": "pqblocks-fips-dualmode",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "PQ cryptography",
+      "description": "Switch between classical and hybrid cryptographic modes.",
+      "repository": "https://github.com/PQBlocks/fips-dualmode",
+      "registry": "https://pypi.org/project/pqblocks-fips-dualmode/",
+      "docs": "https://pqblocks.github.io/packages/fips-dualmode/"
+    },
+    {
+      "name": "pqblocks-hybrid-cert-validator",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "PQ cryptography",
+      "description": "Inspect composite signatures in X.509 certificates.",
+      "repository": "https://github.com/PQBlocks/hybrid-cert-validator",
+      "registry": "https://pypi.org/project/pqblocks-hybrid-cert-validator/",
+      "docs": "https://pqblocks.github.io/packages/hybrid-cert-validator/"
+    },
+    {
+      "name": "pqblocks-jose",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "PQ cryptography",
+      "description": "Work with hybrid signatures and encryption in JOSE tokens.",
+      "repository": "https://github.com/PQBlocks/hybrid-jose",
+      "registry": "https://pypi.org/project/pqblocks-jose/",
+      "docs": "https://pqblocks.github.io/packages/jose/"
+    },
+    {
+      "name": "pqblocks-primitives",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "PQ cryptography",
+      "description": "Use ML-KEM, ML-DSA and SLH-DSA primitives.",
+      "repository": "https://github.com/PQBlocks/fips-pqc-primitives",
+      "registry": "https://pypi.org/project/pqblocks-primitives/",
+      "docs": "https://pqblocks.github.io/packages/primitives/"
+    },
+    {
+      "name": "pqblocks-qse-sdk",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "PQ cryptography",
+      "description": "Integrate post-quantum key establishment and signatures.",
+      "repository": "https://github.com/PQBlocks/pqblock-qse-sdk",
+      "registry": "https://pypi.org/project/pqblocks-qse-sdk/",
+      "docs": "https://pqblocks.github.io/packages/qse-sdk/"
+    },
+    {
+      "name": "pqblocks-sigstore-ml-dsa",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "PQ cryptography",
+      "description": "Work with ML-DSA signatures, DSSE envelopes and Rekor records.",
+      "repository": "https://github.com/PQBlocks/sigstore-ml-dsa",
+      "registry": "https://pypi.org/project/pqblocks-sigstore-ml-dsa/",
+      "docs": "https://pqblocks.github.io/packages/sigstore-ml-dsa/"
+    },
+    {
+      "name": "pqblocks-anneal-sa",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Quantum-inspired",
+      "description": "Run a classical simulated annealing baseline.",
+      "repository": "https://github.com/PQBlocks/simulated-annealing",
+      "registry": "https://pypi.org/project/pqblocks-anneal-sa/",
+      "docs": "https://pqblocks.github.io/packages/anneal-sa/"
+    },
+    {
+      "name": "pqblocks-anneal-schedule",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Quantum-inspired",
+      "description": "Construct annealing schedules from instance statistics.",
+      "repository": "https://github.com/PQBlocks/annealing-schedule",
+      "registry": "https://pypi.org/project/pqblocks-anneal-schedule/",
+      "docs": "https://pqblocks.github.io/packages/anneal-schedule/"
+    },
+    {
+      "name": "pqblocks-anneal-sqa",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Quantum-inspired",
+      "description": "Simulate quantum annealing using a classical Monte Carlo method.",
+      "repository": "https://github.com/PQBlocks/simulated-quantum-annealing",
+      "registry": "https://pypi.org/project/pqblocks-anneal-sqa/",
+      "docs": "https://pqblocks.github.io/packages/anneal-sqa/"
+    },
+    {
+      "name": "pqblocks-bifurcation",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Quantum-inspired",
+      "description": "Explore ballistic and discrete simulated bifurcation.",
+      "repository": "https://github.com/PQBlocks/simulated-bifurcation",
+      "registry": "https://pypi.org/project/pqblocks-bifurcation/",
+      "docs": "https://pqblocks.github.io/packages/bifurcation/"
+    },
+    {
+      "name": "pqblocks-digital-anneal",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Quantum-inspired",
+      "description": "Explore a parallel-trial heuristic for Ising and QUBO problems.",
+      "repository": "https://github.com/PQBlocks/digital-annealing",
+      "registry": "https://pypi.org/project/pqblocks-digital-anneal/",
+      "docs": "https://pqblocks.github.io/packages/digital-anneal/"
+    },
+    {
+      "name": "pqblocks-population-anneal",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Quantum-inspired",
+      "description": "Explore population annealing for Ising and QUBO models.",
+      "repository": "https://github.com/PQBlocks/population-annealing",
+      "registry": "https://pypi.org/project/pqblocks-population-anneal/",
+      "docs": "https://pqblocks.github.io/packages/population-anneal/"
+    },
+    {
+      "name": "pqblocks-qiea",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Quantum-inspired",
+      "description": "Model an evolutionary search using simulated quantum bits.",
+      "repository": "https://github.com/PQBlocks/quantum-inspired-evolutionary",
+      "registry": "https://pypi.org/project/pqblocks-qiea/",
+      "docs": "https://pqblocks.github.io/packages/qiea/"
+    },
+    {
+      "name": "pqblocks-qubo",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Quantum-inspired",
+      "description": "Build and convert binary quadratic optimisation models.",
+      "repository": "https://github.com/PQBlocks/qubo-core",
+      "registry": "https://pypi.org/project/pqblocks-qubo/",
+      "docs": "https://pqblocks.github.io/packages/qubo/"
+    },
+    {
+      "name": "pqblocks-qubo-bench",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Quantum-inspired",
+      "description": "Compare optimisation runs against reference results.",
+      "repository": "https://github.com/PQBlocks/qubo-benchmark-harness",
+      "registry": "https://pypi.org/project/pqblocks-qubo-bench/",
+      "docs": "https://pqblocks.github.io/packages/qubo-bench/"
+    },
+    {
+      "name": "pqblocks-sparse-bifurcation",
+      "ecosystem": "python",
+      "version": "0.1.0",
+      "area": "Quantum-inspired",
+      "description": "Solve sparse Ising and QUBO instances using discrete bifurcation.",
+      "repository": "https://github.com/PQBlocks/sparse-bifurcation",
+      "registry": "https://pypi.org/project/pqblocks-sparse-bifurcation/",
+      "docs": "https://pqblocks.github.io/packages/sparse-bifurcation/"
+    }
+  ]
+}
