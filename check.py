@@ -41,7 +41,7 @@ def validate(data):
         else:
             raise ValueError("Unknown ecosystem")
         if not (valid and re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", slug)
-                and p["docs"] == f"https://pqblocks.github.io/packages/{slug}/"
+                and p["docs"] == f"https://docs.pqblocks.org/packages/{slug}/"
                 and re.fullmatch(r"https://github\.com/PQBlocks/[a-z0-9-]+", p["repository"])
                 and re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", p["version"])
                 and p["area"] in AREAS
@@ -69,7 +69,7 @@ def render(data):
         "# PQBlocks package index", "",
         f"**{len(rows)} packages** · {counts['python']} Python · {counts['npm']} npm · Snapshot {data['as_of']}", "",
         "Choose a task, then use the package link for its source, the version for its registry or the guide for examples and limits.", "",
-        "[Download JSON](packages.json) · [Browse recipes](https://pqblocks.github.io/recipes/) · [Suggest a correction](CONTRIBUTING.md)", "",
+        "[Download JSON](packages.json) · [Browse recipes](https://docs.pqblocks.org/recipes/) · [Suggest a correction](CONTRIBUTING.md)", "",
         "## Where to start", "",
         "| Task | Packages |", "| --- | ---: |",
     ]

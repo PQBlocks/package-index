@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "as_of": "2026-12-23",
-  "catalog_commit": "89dc04e32086ebe423a2d5f03b3b09ad699cf2ec",
+  "as_of": "2026-12-27",
+  "catalog_commit": "9e5cea84ca7b19c65daec9a146714ae9d41a294d",
   "packages": [
     {
       "name": "@pqblocks/aq-cbom-ccf",
@@ -11,7 +11,7 @@
       "description": "Check a cryptographic bill of materials against the Applied Quantum profile.",
       "repository": "https://github.com/PQBlocks/aq-cbom-ccf",
       "registry": "https://www.npmjs.com/package/@pqblocks/aq-cbom-ccf",
-      "docs": "https://pqblocks.github.io/packages/aq-cbom-ccf/"
+      "docs": "https://docs.pqblocks.org/packages/aq-cbom-ccf/"
     },
     {
       "name": "@pqblocks/browser-pqc-verifier",
@@ -21,7 +21,7 @@
       "description": "Inspect post-quantum certificates and chains in JavaScript.",
       "repository": "https://github.com/PQBlocks/browser-pqc-verifier",
       "registry": "https://www.npmjs.com/package/@pqblocks/browser-pqc-verifier",
-      "docs": "https://pqblocks.github.io/packages/browser-pqc-verifier/"
+      "docs": "https://docs.pqblocks.org/packages/browser-pqc-verifier/"
     },
     {
       "name": "@pqblocks/pqc-acvp-runner",
@@ -31,7 +31,7 @@
       "description": "Run ML-KEM and ML-DSA test vectors in Node.js.",
       "repository": "https://github.com/PQBlocks/pqc-acvp-runner",
       "registry": "https://www.npmjs.com/package/@pqblocks/pqc-acvp-runner",
-      "docs": "https://pqblocks.github.io/packages/pqc-acvp-runner/"
+      "docs": "https://docs.pqblocks.org/packages/pqc-acvp-runner/"
     },
     {
       "name": "pqblocks-acvp",
@@ -41,7 +41,7 @@
       "description": "Compare ML-KEM and ML-DSA results across implementations using ACVP vectors.",
       "repository": "https://github.com/PQBlocks/acvp-conformance",
       "registry": "https://pypi.org/project/pqblocks-acvp/",
-      "docs": "https://pqblocks.github.io/packages/acvp/"
+      "docs": "https://docs.pqblocks.org/packages/acvp/"
     },
     {
       "name": "pqblocks-cbom-ccf",
@@ -51,7 +51,7 @@
       "description": "Check CycloneDX cryptographic inventory conformance.",
       "repository": "https://github.com/PQBlocks/cbom-ccf",
       "registry": "https://pypi.org/project/pqblocks-cbom-ccf/",
-      "docs": "https://pqblocks.github.io/packages/cbom-ccf/"
+      "docs": "https://docs.pqblocks.org/packages/cbom-ccf/"
     },
     {
       "name": "pqblocks-fips-check",
@@ -61,7 +61,7 @@
       "description": "Check ML-KEM and ML-DSA boundary conditions and hybrid key exchange.",
       "repository": "https://github.com/PQBlocks/fips-boundary-validator",
       "registry": "https://pypi.org/project/pqblocks-fips-check/",
-      "docs": "https://pqblocks.github.io/packages/fips-check/"
+      "docs": "https://docs.pqblocks.org/packages/fips-check/"
     },
     {
       "name": "pqblocks-csr-pop",
@@ -71,7 +71,7 @@
       "description": "Build certificate requests with ML-KEM proof of possession.",
       "repository": "https://github.com/PQBlocks/mlkem-csr-pop",
       "registry": "https://pypi.org/project/pqblocks-csr-pop/",
-      "docs": "https://pqblocks.github.io/packages/csr-pop/"
+      "docs": "https://docs.pqblocks.org/packages/csr-pop/"
     },
     {
       "name": "pqblocks-jwe",
@@ -81,7 +81,7 @@
       "description": "Encode and parse a hybrid JWE representation.",
       "repository": "https://github.com/PQBlocks/hybrid-jwe",
       "registry": "https://pypi.org/project/pqblocks-jwe/",
-      "docs": "https://pqblocks.github.io/packages/jwe/"
+      "docs": "https://docs.pqblocks.org/packages/jwe/"
     },
     {
       "name": "pqblocks-openpgp",
@@ -91,7 +91,7 @@
       "description": "Work with post-quantum OpenPGP messages.",
       "repository": "https://github.com/PQBlocks/openpgp",
       "registry": "https://pypi.org/project/pqblocks-openpgp/",
-      "docs": "https://pqblocks.github.io/packages/openpgp/"
+      "docs": "https://docs.pqblocks.org/packages/openpgp/"
     },
     {
       "name": "pqblocks-tls",
@@ -101,7 +101,7 @@
       "description": "Test hybrid TLS handshake formats in a controlled development environment.",
       "repository": "https://github.com/PQBlocks/tls-hybrid-fuzzer",
       "registry": "https://pypi.org/project/pqblocks-tls/",
-      "docs": "https://pqblocks.github.io/packages/tls/"
+      "docs": "https://docs.pqblocks.org/packages/tls/"
     },
     {
       "name": "pqblocks-tls-interop",
@@ -111,7 +111,7 @@
       "description": "Inspect hybrid TLS negotiation up to ServerHello.",
       "repository": "https://github.com/PQBlocks/tls-hybrid-interop",
       "registry": "https://pypi.org/project/pqblocks-tls-interop/",
-      "docs": "https://pqblocks.github.io/packages/tls-interop/"
+      "docs": "https://docs.pqblocks.org/packages/tls-interop/"
     },
     {
       "name": "pqblocks-wire",
@@ -121,7 +121,7 @@
       "description": "Encode and parse PQBlocks length-prefixed cryptographic frames.",
       "repository": "https://github.com/PQBlocks/pqc-wireformat",
       "registry": "https://pypi.org/project/pqblocks-wire/",
-      "docs": "https://pqblocks.github.io/packages/wire/"
+      "docs": "https://docs.pqblocks.org/packages/wire/"
     },
     {
       "name": "@pqblocks/cnsa2-cbom-auditor",
@@ -131,7 +131,7 @@
       "description": "Generate and compare cryptographic inventories against CNSA 2.0 policy.",
       "repository": "https://github.com/PQBlocks/cnsa2-cbom-auditor",
       "registry": "https://www.npmjs.com/package/@pqblocks/cnsa2-cbom-auditor",
-      "docs": "https://pqblocks.github.io/packages/cnsa2-cbom-auditor/"
+      "docs": "https://docs.pqblocks.org/packages/cnsa2-cbom-auditor/"
     },
     {
       "name": "@pqblocks/cnsa2-pki-auditor",
@@ -141,7 +141,7 @@
       "description": "Review an X.509 certificate estate against CNSA 2.0 policy.",
       "repository": "https://github.com/PQBlocks/cnsa2-pki-auditor",
       "registry": "https://www.npmjs.com/package/@pqblocks/cnsa2-pki-auditor",
-      "docs": "https://pqblocks.github.io/packages/cnsa2-pki-auditor/"
+      "docs": "https://docs.pqblocks.org/packages/cnsa2-pki-auditor/"
     },
     {
       "name": "@pqblocks/pqc-compat-registry",
@@ -151,7 +151,7 @@
       "description": "Look up algorithm identifiers and parameter sizes.",
       "repository": "https://github.com/PQBlocks/pqc-compat-registry",
       "registry": "https://www.npmjs.com/package/@pqblocks/pqc-compat-registry",
-      "docs": "https://pqblocks.github.io/packages/pqc-compat-registry/"
+      "docs": "https://docs.pqblocks.org/packages/pqc-compat-registry/"
     },
     {
       "name": "pqblocks-agility",
@@ -161,7 +161,7 @@
       "description": "Track cryptographic agility and inventory changes in CI.",
       "repository": "https://github.com/PQBlocks/crypto-agility",
       "registry": "https://pypi.org/project/pqblocks-agility/",
-      "docs": "https://pqblocks.github.io/packages/agility/"
+      "docs": "https://docs.pqblocks.org/packages/agility/"
     },
     {
       "name": "pqblocks-binary-cbom",
@@ -171,7 +171,7 @@
       "description": "Build a cryptographic inventory from binary artifacts.",
       "repository": "https://github.com/PQBlocks/binary-deadline-cbom",
       "registry": "https://pypi.org/project/pqblocks-binary-cbom/",
-      "docs": "https://pqblocks.github.io/packages/binary-cbom/"
+      "docs": "https://docs.pqblocks.org/packages/binary-cbom/"
     },
     {
       "name": "pqblocks-cbom",
@@ -181,7 +181,7 @@
       "description": "Enrich CycloneDX inventories with cryptographic metadata.",
       "repository": "https://github.com/PQBlocks/cbom-enricher",
       "registry": "https://pypi.org/project/pqblocks-cbom/",
-      "docs": "https://pqblocks.github.io/packages/cbom/"
+      "docs": "https://docs.pqblocks.org/packages/cbom/"
     },
     {
       "name": "pqblocks-cnsa-evidence",
@@ -191,7 +191,7 @@
       "description": "Prepare migration evidence from inventories and build lockfiles.",
       "repository": "https://github.com/PQBlocks/cnsa-evidence-pack",
       "registry": "https://pypi.org/project/pqblocks-cnsa-evidence/",
-      "docs": "https://pqblocks.github.io/packages/cnsa-evidence/"
+      "docs": "https://docs.pqblocks.org/packages/cnsa-evidence/"
     },
     {
       "name": "pqblocks-crypto-deprecation",
@@ -201,7 +201,7 @@
       "description": "Look up algorithm transition dates and their cited guidance.",
       "repository": "https://github.com/PQBlocks/crypto-deprecation",
       "registry": "https://pypi.org/project/pqblocks-crypto-deprecation/",
-      "docs": "https://pqblocks.github.io/packages/crypto-deprecation/"
+      "docs": "https://docs.pqblocks.org/packages/crypto-deprecation/"
     },
     {
       "name": "pqblocks-jwe-audit",
@@ -211,7 +211,7 @@
       "description": "Check JWE algorithms and parameters against policy.",
       "repository": "https://github.com/PQBlocks/jwe-policy-auditor",
       "registry": "https://pypi.org/project/pqblocks-jwe-audit/",
-      "docs": "https://pqblocks.github.io/packages/jwe-audit/"
+      "docs": "https://docs.pqblocks.org/packages/jwe-audit/"
     },
     {
       "name": "pqblocks-lint",
@@ -221,7 +221,7 @@
       "description": "Trace selected cryptographic operations in Python source.",
       "repository": "https://github.com/PQBlocks/pqc-lint",
       "registry": "https://pypi.org/project/pqblocks-lint/",
-      "docs": "https://pqblocks.github.io/packages/lint/"
+      "docs": "https://docs.pqblocks.org/packages/lint/"
     },
     {
       "name": "pqblocks-policy",
@@ -231,7 +231,7 @@
       "description": "Evaluate assets and inventories against a policy profile.",
       "repository": "https://github.com/PQBlocks/crypto-policy-engine",
       "registry": "https://pypi.org/project/pqblocks-policy/",
-      "docs": "https://pqblocks.github.io/packages/policy/"
+      "docs": "https://docs.pqblocks.org/packages/policy/"
     },
     {
       "name": "pqblocks-scan",
@@ -241,7 +241,17 @@
       "description": "Inventory cryptography in source code and produce CBOM and SARIF reports.",
       "repository": "https://github.com/PQBlocks/cbom-scanner",
       "registry": "https://pypi.org/project/pqblocks-scan/",
-      "docs": "https://pqblocks.github.io/packages/scan/"
+      "docs": "https://docs.pqblocks.org/packages/scan/"
+    },
+    {
+      "name": "@pqblocks/post-quantum-verify",
+      "ecosystem": "npm",
+      "version": "0.1.0",
+      "area": "PQ cryptography",
+      "description": "Verify ML-DSA signatures or require both ML-DSA and Ed25519 on a release.",
+      "repository": "https://github.com/PQBlocks/post-quantum-verify",
+      "registry": "https://www.npmjs.com/package/@pqblocks/post-quantum-verify",
+      "docs": "https://docs.pqblocks.org/packages/post-quantum-verify/"
     },
     {
       "name": "pqblocks-core",
@@ -251,7 +261,7 @@
       "description": "Access the hybrid cryptography SDK and its C libraries.",
       "repository": "https://github.com/PQBlocks/hybrid-sdk",
       "registry": "https://pypi.org/project/pqblocks-core/",
-      "docs": "https://pqblocks.github.io/packages/core/"
+      "docs": "https://docs.pqblocks.org/packages/core/"
     },
     {
       "name": "pqblocks-ct-verify",
@@ -261,7 +271,7 @@
       "description": "Work with Certificate Transparency timestamps and ML-DSA.",
       "repository": "https://github.com/PQBlocks/ct-verify",
       "registry": "https://pypi.org/project/pqblocks-ct-verify/",
-      "docs": "https://pqblocks.github.io/packages/ct-verify/"
+      "docs": "https://docs.pqblocks.org/packages/ct-verify/"
     },
     {
       "name": "pqblocks-files",
@@ -271,7 +281,7 @@
       "description": "Encrypt files using hybrid key establishment and authenticated chunks.",
       "repository": "https://github.com/PQBlocks/hybrid-file-encryption",
       "registry": "https://pypi.org/project/pqblocks-files/",
-      "docs": "https://pqblocks.github.io/packages/files/"
+      "docs": "https://docs.pqblocks.org/packages/files/"
     },
     {
       "name": "pqblocks-fips-dualmode",
@@ -281,7 +291,7 @@
       "description": "Switch between classical and hybrid cryptographic modes.",
       "repository": "https://github.com/PQBlocks/fips-dualmode",
       "registry": "https://pypi.org/project/pqblocks-fips-dualmode/",
-      "docs": "https://pqblocks.github.io/packages/fips-dualmode/"
+      "docs": "https://docs.pqblocks.org/packages/fips-dualmode/"
     },
     {
       "name": "pqblocks-hybrid-cert-validator",
@@ -291,7 +301,7 @@
       "description": "Inspect composite signatures in X.509 certificates.",
       "repository": "https://github.com/PQBlocks/hybrid-cert-validator",
       "registry": "https://pypi.org/project/pqblocks-hybrid-cert-validator/",
-      "docs": "https://pqblocks.github.io/packages/hybrid-cert-validator/"
+      "docs": "https://docs.pqblocks.org/packages/hybrid-cert-validator/"
     },
     {
       "name": "pqblocks-jose",
@@ -301,7 +311,7 @@
       "description": "Work with hybrid signatures and encryption in JOSE tokens.",
       "repository": "https://github.com/PQBlocks/hybrid-jose",
       "registry": "https://pypi.org/project/pqblocks-jose/",
-      "docs": "https://pqblocks.github.io/packages/jose/"
+      "docs": "https://docs.pqblocks.org/packages/jose/"
     },
     {
       "name": "pqblocks-primitives",
@@ -311,7 +321,7 @@
       "description": "Use ML-KEM, ML-DSA and SLH-DSA primitives.",
       "repository": "https://github.com/PQBlocks/fips-pqc-primitives",
       "registry": "https://pypi.org/project/pqblocks-primitives/",
-      "docs": "https://pqblocks.github.io/packages/primitives/"
+      "docs": "https://docs.pqblocks.org/packages/primitives/"
     },
     {
       "name": "pqblocks-qse-sdk",
@@ -321,7 +331,7 @@
       "description": "Integrate post-quantum key establishment and signatures.",
       "repository": "https://github.com/PQBlocks/pqblock-qse-sdk",
       "registry": "https://pypi.org/project/pqblocks-qse-sdk/",
-      "docs": "https://pqblocks.github.io/packages/qse-sdk/"
+      "docs": "https://docs.pqblocks.org/packages/qse-sdk/"
     },
     {
       "name": "pqblocks-sigstore-ml-dsa",
@@ -331,7 +341,7 @@
       "description": "Work with ML-DSA signatures, DSSE envelopes and Rekor records.",
       "repository": "https://github.com/PQBlocks/sigstore-ml-dsa",
       "registry": "https://pypi.org/project/pqblocks-sigstore-ml-dsa/",
-      "docs": "https://pqblocks.github.io/packages/sigstore-ml-dsa/"
+      "docs": "https://docs.pqblocks.org/packages/sigstore-ml-dsa/"
     },
     {
       "name": "pqblocks-anneal-sa",
@@ -341,7 +351,7 @@
       "description": "Run a classical simulated annealing baseline.",
       "repository": "https://github.com/PQBlocks/simulated-annealing",
       "registry": "https://pypi.org/project/pqblocks-anneal-sa/",
-      "docs": "https://pqblocks.github.io/packages/anneal-sa/"
+      "docs": "https://docs.pqblocks.org/packages/anneal-sa/"
     },
     {
       "name": "pqblocks-anneal-schedule",
@@ -351,7 +361,7 @@
       "description": "Construct annealing schedules from instance statistics.",
       "repository": "https://github.com/PQBlocks/annealing-schedule",
       "registry": "https://pypi.org/project/pqblocks-anneal-schedule/",
-      "docs": "https://pqblocks.github.io/packages/anneal-schedule/"
+      "docs": "https://docs.pqblocks.org/packages/anneal-schedule/"
     },
     {
       "name": "pqblocks-anneal-sqa",
@@ -361,7 +371,7 @@
       "description": "Simulate quantum annealing using a classical Monte Carlo method.",
       "repository": "https://github.com/PQBlocks/simulated-quantum-annealing",
       "registry": "https://pypi.org/project/pqblocks-anneal-sqa/",
-      "docs": "https://pqblocks.github.io/packages/anneal-sqa/"
+      "docs": "https://docs.pqblocks.org/packages/anneal-sqa/"
     },
     {
       "name": "pqblocks-bifurcation",
@@ -371,7 +381,7 @@
       "description": "Explore ballistic and discrete simulated bifurcation.",
       "repository": "https://github.com/PQBlocks/simulated-bifurcation",
       "registry": "https://pypi.org/project/pqblocks-bifurcation/",
-      "docs": "https://pqblocks.github.io/packages/bifurcation/"
+      "docs": "https://docs.pqblocks.org/packages/bifurcation/"
     },
     {
       "name": "pqblocks-digital-anneal",
@@ -381,7 +391,7 @@
       "description": "Explore a parallel-trial heuristic for Ising and QUBO problems.",
       "repository": "https://github.com/PQBlocks/digital-annealing",
       "registry": "https://pypi.org/project/pqblocks-digital-anneal/",
-      "docs": "https://pqblocks.github.io/packages/digital-anneal/"
+      "docs": "https://docs.pqblocks.org/packages/digital-anneal/"
     },
     {
       "name": "pqblocks-population-anneal",
@@ -391,7 +401,7 @@
       "description": "Explore population annealing for Ising and QUBO models.",
       "repository": "https://github.com/PQBlocks/population-annealing",
       "registry": "https://pypi.org/project/pqblocks-population-anneal/",
-      "docs": "https://pqblocks.github.io/packages/population-anneal/"
+      "docs": "https://docs.pqblocks.org/packages/population-anneal/"
     },
     {
       "name": "pqblocks-qiea",
@@ -401,7 +411,7 @@
       "description": "Model an evolutionary search using simulated quantum bits.",
       "repository": "https://github.com/PQBlocks/quantum-inspired-evolutionary",
       "registry": "https://pypi.org/project/pqblocks-qiea/",
-      "docs": "https://pqblocks.github.io/packages/qiea/"
+      "docs": "https://docs.pqblocks.org/packages/qiea/"
     },
     {
       "name": "pqblocks-qubo",
@@ -411,7 +421,7 @@
       "description": "Build and convert binary quadratic optimisation models.",
       "repository": "https://github.com/PQBlocks/qubo-core",
       "registry": "https://pypi.org/project/pqblocks-qubo/",
-      "docs": "https://pqblocks.github.io/packages/qubo/"
+      "docs": "https://docs.pqblocks.org/packages/qubo/"
     },
     {
       "name": "pqblocks-qubo-bench",
@@ -421,7 +431,7 @@
       "description": "Compare optimisation runs against reference results.",
       "repository": "https://github.com/PQBlocks/qubo-benchmark-harness",
       "registry": "https://pypi.org/project/pqblocks-qubo-bench/",
-      "docs": "https://pqblocks.github.io/packages/qubo-bench/"
+      "docs": "https://docs.pqblocks.org/packages/qubo-bench/"
     },
     {
       "name": "pqblocks-sparse-bifurcation",
@@ -431,7 +441,7 @@
       "description": "Solve sparse Ising and QUBO instances using discrete bifurcation.",
       "repository": "https://github.com/PQBlocks/sparse-bifurcation",
       "registry": "https://pypi.org/project/pqblocks-sparse-bifurcation/",
-      "docs": "https://pqblocks.github.io/packages/sparse-bifurcation/"
+      "docs": "https://docs.pqblocks.org/packages/sparse-bifurcation/"
     }
   ]
 }
