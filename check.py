@@ -32,16 +32,21 @@ def validate(data):
             raise ValueError(f"Duplicate package or repository for {name}")
         seen.add(name)
         repos.add(p["repository"].lower())
+        prefix = ""
         if p["ecosystem"] == "python":
             slug = name.removeprefix("pqblocks-")
             valid = name.startswith("pqblocks-") and p["registry"] == f"https://pypi.org/project/{name}/"
         elif p["ecosystem"] == "npm":
             slug = name.removeprefix("@pqblocks/")
             valid = name.startswith("@pqblocks/") and p["registry"] == f"https://www.npmjs.com/package/{name}"
+        elif p["ecosystem"] == "rust":
+            slug = name.removeprefix("pqblocks-")
+            prefix = "rust/"
+            valid = name.startswith("pqblocks-") and p["registry"] == f"https://crates.io/crates/{name}"
         else:
             raise ValueError("Unknown ecosystem")
         if not (valid and re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", slug)
-                and p["docs"] == f"https://docs.pqblocks.org/packages/{slug}/"
+                and p["docs"] == f"https://docs.pqblocks.org/packages/{prefix}{slug}/"
                 and re.fullmatch(r"https://github\.com/PQBlocks/[a-z0-9-]+", p["repository"])
                 and re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", p["version"])
                 and p["area"] in AREAS
@@ -51,10 +56,17 @@ def validate(data):
         raise ValueError("Empty catalog")
 
 
+def rust_area(name):
+    return {"pqblocks-verify": "PQ cryptography", "pqblocks-spki": "Interoperability",
+            "pqblocks-tls-evidence": "Migration & readiness"}[name]
+
+
 def compare(data, upstream):
     expected = Counter((p["import_npm"] if p["ecosystem"] == "npm" else p["package"],
                         p["version"], p["url"], p["area"], p["ecosystem"])
                        for p in upstream["packages"])
+    expected.update((p["package"], p["version"], p["url"], rust_area(p["package"]), "rust")
+                    for p in upstream.get("rust", []))
     actual = Counter((p["name"], p["version"], p["repository"], p["area"], p["ecosystem"])
                      for p in data["packages"])
     if expected != actual:
@@ -64,10 +76,10 @@ def compare(data, upstream):
 def render(data):
     rows = data["packages"]
     counts = Counter(p["ecosystem"] for p in rows)
-    url = f"https://github.com/PQBlocks/pqblocks.github.io/blob/{data['catalog_commit']}/data/catalog.json"
+    url = f"https://github.com/PQBlocks/pqblocks.github.io/blob/{data['catalog_commit']}/docs/catalog.json"
     lines = [
         "# PQBlocks package index", "",
-        f"**{len(rows)} packages** · {counts['python']} Python · {counts['npm']} npm · Snapshot {data['as_of']}", "",
+        f"**{len(rows)} packages** · {counts['python']} Python · {counts['npm']} npm · {counts['rust']} Rust · Snapshot {data['as_of']}", "",
         "Choose a task, then use the package link for its source, the version for its registry or the guide for examples and limits.", "",
         "[Download JSON](packages.json) · [Browse recipes](https://docs.pqblocks.org/recipes/) · [Suggest a correction](CONTRIBUTING.md)", "",
         "## Where to start", "",
@@ -81,8 +93,9 @@ def render(data):
         lines.extend([f"## {area}", "", "| Package | Snapshot release | Purpose | Docs |", "| --- | --- | --- | --- |"])
         for p in sorted(rows, key=lambda p: p["name"]):
             if p["area"] == area:
-                registry = "PyPI" if p["ecosystem"] == "python" else "npm"
-                link = p["registry"] + (p["version"] + "/" if registry == "PyPI" else "/v/" + p["version"])
+                registry = {"python": "PyPI", "npm": "npm", "rust": "crates.io"}[p["ecosystem"]]
+                suffix = {"PyPI": "{}/", "npm": "/v/{}", "crates.io": "/{}"}[registry]
+                link = p["registry"] + suffix.format(p["version"])
                 lines.append(f"| [{p['name']}]({p['repository']}) | [{registry} {p['version']}]({link}) | {p['description']} | [Guide]({p['docs']}) |")
         lines.append("")
     lines.extend(["## Use the data", "",

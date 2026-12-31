@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "as_of": "2026-12-27",
-  "catalog_commit": "9e5cea84ca7b19c65daec9a146714ae9d41a294d",
+  "as_of": "2026-12-31",
+  "catalog_commit": "3d0a943eb50d5a87bb70b8adddcf119cdf0764d5",
   "packages": [
     {
       "name": "@pqblocks/aq-cbom-ccf",
@@ -442,6 +442,36 @@
       "repository": "https://github.com/PQBlocks/sparse-bifurcation",
       "registry": "https://pypi.org/project/pqblocks-sparse-bifurcation/",
       "docs": "https://docs.pqblocks.org/packages/sparse-bifurcation/"
+    },
+    {
+      "name": "pqblocks-spki",
+      "ecosystem": "rust",
+      "version": "0.1.0",
+      "area": "Interoperability",
+      "description": "Identify the algorithm and intended role of a public key in a certificate.",
+      "repository": "https://github.com/PQBlocks/pqblocks-spki",
+      "registry": "https://crates.io/crates/pqblocks-spki",
+      "docs": "https://docs.pqblocks.org/packages/rust/spki/"
+    },
+    {
+      "name": "pqblocks-tls-evidence",
+      "ecosystem": "rust",
+      "version": "0.1.0",
+      "area": "Migration & readiness",
+      "description": "Record which key exchange a Rust TLS connection actually negotiated.",
+      "repository": "https://github.com/PQBlocks/pqblocks-tls-evidence",
+      "registry": "https://crates.io/crates/pqblocks-tls-evidence",
+      "docs": "https://docs.pqblocks.org/packages/rust/tls-evidence/"
+    },
+    {
+      "name": "pqblocks-verify",
+      "ecosystem": "rust",
+      "version": "0.1.0",
+      "area": "PQ cryptography",
+      "description": "Verify pure ML-DSA or require both Ed25519 and ML-DSA on a release manifest.",
+      "repository": "https://github.com/PQBlocks/pqblocks-verify",
+      "registry": "https://crates.io/crates/pqblocks-verify",
+      "docs": "https://docs.pqblocks.org/packages/rust/verify/"
     }
   ]
 }

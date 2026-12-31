@@ -29,6 +29,13 @@ class IndexTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             check.compare(self.data, {'packages': []})
 
+    def test_rust_release_links(self):
+        item = next(p for p in self.data["packages"] if p["ecosystem"] == "rust")
+        self.assertIn(item["registry"] + "/" + item["version"], check.render(self.data))
+        item["docs"] = item["docs"].replace("/rust/", "/")
+        with self.assertRaises(ValueError):
+            check.validate(self.data)
+
     def test_scoped_npm_identity(self):
         item = next(p for p in self.data['packages'] if p['ecosystem'] == 'npm')
         self.assertTrue(item['name'].startswith('@pqblocks/'))

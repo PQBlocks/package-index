@@ -1,6 +1,6 @@
 # PQBlocks package index
 
-**44 packages** · 37 Python · 7 npm · Snapshot 2026-12-27
+**47 packages** · 37 Python · 7 npm · 3 Rust · Snapshot 2026-12-31
 
 Choose a task, then use the package link for its source, the version for its registry or the guide for examples and limits.
 
@@ -10,9 +10,9 @@ Choose a task, then use the package link for its source, the version for its reg
 
 | Task | Packages |
 | --- | ---: |
-| [Find cryptography, compare inventories or prepare evidence.](#migration--readiness) | 12 |
-| [Use post-quantum primitives, tokens and file formats.](#pq-cryptography) | 10 |
-| [Work with protocols and encodings across applications.](#interoperability) | 6 |
+| [Find cryptography, compare inventories or prepare evidence.](#migration--readiness) | 13 |
+| [Use post-quantum primitives, tokens and file formats.](#pq-cryptography) | 11 |
+| [Work with protocols and encodings across applications.](#interoperability) | 7 |
 | [Check data formats, certificates and test vectors.](#conformance) | 6 |
 | [Model optimisation problems and compare solvers with classical baselines.](#quantum-inspired) | 10 |
 
@@ -34,6 +34,7 @@ A CBOM is a cryptographic bill of materials. QUBO stands for quadratic unconstra
 | [pqblocks-lint](https://github.com/PQBlocks/pqc-lint) | [PyPI 0.1.0](https://pypi.org/project/pqblocks-lint/0.1.0/) | Trace selected cryptographic operations in Python source. | [Guide](https://docs.pqblocks.org/packages/lint/) |
 | [pqblocks-policy](https://github.com/PQBlocks/crypto-policy-engine) | [PyPI 0.1.0](https://pypi.org/project/pqblocks-policy/0.1.0/) | Evaluate assets and inventories against a policy profile. | [Guide](https://docs.pqblocks.org/packages/policy/) |
 | [pqblocks-scan](https://github.com/PQBlocks/cbom-scanner) | [PyPI 0.1.0](https://pypi.org/project/pqblocks-scan/0.1.0/) | Inventory cryptography in source code and produce CBOM and SARIF reports. | [Guide](https://docs.pqblocks.org/packages/scan/) |
+| [pqblocks-tls-evidence](https://github.com/PQBlocks/pqblocks-tls-evidence) | [crates.io 0.1.0](https://crates.io/crates/pqblocks-tls-evidence/0.1.0) | Record which key exchange a Rust TLS connection actually negotiated. | [Guide](https://docs.pqblocks.org/packages/rust/tls-evidence/) |
 
 ## PQ cryptography
 
@@ -49,6 +50,7 @@ A CBOM is a cryptographic bill of materials. QUBO stands for quadratic unconstra
 | [pqblocks-primitives](https://github.com/PQBlocks/fips-pqc-primitives) | [PyPI 0.1.0](https://pypi.org/project/pqblocks-primitives/0.1.0/) | Use ML-KEM, ML-DSA and SLH-DSA primitives. | [Guide](https://docs.pqblocks.org/packages/primitives/) |
 | [pqblocks-qse-sdk](https://github.com/PQBlocks/pqblock-qse-sdk) | [PyPI 0.1.0](https://pypi.org/project/pqblocks-qse-sdk/0.1.0/) | Integrate post-quantum key establishment and signatures. | [Guide](https://docs.pqblocks.org/packages/qse-sdk/) |
 | [pqblocks-sigstore-ml-dsa](https://github.com/PQBlocks/sigstore-ml-dsa) | [PyPI 0.1.0](https://pypi.org/project/pqblocks-sigstore-ml-dsa/0.1.0/) | Work with ML-DSA signatures, DSSE envelopes and Rekor records. | [Guide](https://docs.pqblocks.org/packages/sigstore-ml-dsa/) |
+| [pqblocks-verify](https://github.com/PQBlocks/pqblocks-verify) | [crates.io 0.1.0](https://crates.io/crates/pqblocks-verify/0.1.0) | Verify pure ML-DSA or require both Ed25519 and ML-DSA on a release manifest. | [Guide](https://docs.pqblocks.org/packages/rust/verify/) |
 
 ## Interoperability
 
@@ -57,6 +59,7 @@ A CBOM is a cryptographic bill of materials. QUBO stands for quadratic unconstra
 | [pqblocks-csr-pop](https://github.com/PQBlocks/mlkem-csr-pop) | [PyPI 0.1.0](https://pypi.org/project/pqblocks-csr-pop/0.1.0/) | Build certificate requests with ML-KEM proof of possession. | [Guide](https://docs.pqblocks.org/packages/csr-pop/) |
 | [pqblocks-jwe](https://github.com/PQBlocks/hybrid-jwe) | [PyPI 0.1.0](https://pypi.org/project/pqblocks-jwe/0.1.0/) | Encode and parse a hybrid JWE representation. | [Guide](https://docs.pqblocks.org/packages/jwe/) |
 | [pqblocks-openpgp](https://github.com/PQBlocks/openpgp) | [PyPI 0.1.0](https://pypi.org/project/pqblocks-openpgp/0.1.0/) | Work with post-quantum OpenPGP messages. | [Guide](https://docs.pqblocks.org/packages/openpgp/) |
+| [pqblocks-spki](https://github.com/PQBlocks/pqblocks-spki) | [crates.io 0.1.0](https://crates.io/crates/pqblocks-spki/0.1.0) | Identify the algorithm and intended role of a public key in a certificate. | [Guide](https://docs.pqblocks.org/packages/rust/spki/) |
 | [pqblocks-tls](https://github.com/PQBlocks/tls-hybrid-fuzzer) | [PyPI 0.2.0](https://pypi.org/project/pqblocks-tls/0.2.0/) | Test hybrid TLS handshake formats in a controlled development environment. | [Guide](https://docs.pqblocks.org/packages/tls/) |
 | [pqblocks-tls-interop](https://github.com/PQBlocks/tls-hybrid-interop) | [PyPI 0.1.0](https://pypi.org/project/pqblocks-tls-interop/0.1.0/) | Inspect hybrid TLS negotiation up to ServerHello. | [Guide](https://docs.pqblocks.org/packages/tls-interop/) |
 | [pqblocks-wire](https://github.com/PQBlocks/pqc-wireformat) | [PyPI 0.1.0](https://pypi.org/project/pqblocks-wire/0.1.0/) | Encode and parse PQBlocks length-prefixed cryptographic frames. | [Guide](https://docs.pqblocks.org/packages/wire/) |
@@ -95,6 +98,6 @@ The JSON contains exact distribution names, versions, ecosystems, task areas, de
 python3 -c 'import json; print([p["name"] for p in json.load(open("packages.json"))["packages"] if p["ecosystem"] == "npm"])'
 ```
 
-Scope covers all distributions in the [pinned PQBlocks catalog](https://github.com/PQBlocks/pqblocks.github.io/blob/9e5cea84ca7b19c65daec9a146714ae9d41a294d/data/catalog.json). Versions identify a release at the snapshot date. Packages have separate repositories, requirements and support policies. Inclusion says nothing about independent audit, certification or suitability for a particular deployment.
+Scope covers all distributions in the [pinned PQBlocks catalog](https://github.com/PQBlocks/pqblocks.github.io/blob/3d0a943eb50d5a87bb70b8adddcf119cdf0764d5/docs/catalog.json). Versions identify a release at the snapshot date. Packages have separate repositories, requirements and support policies. Inclusion says nothing about independent audit, certification or suitability for a particular deployment.
 
 [Apache-2.0](LICENSE) · [Security reporting](https://github.com/PQBlocks/.github/blob/main/SECURITY.md)
