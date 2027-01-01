@@ -1,20 +1,30 @@
-# PQBlocks package index
+# PQBlocks · Post Quantum Blocks
 
-**47 packages** · 37 Python · 7 npm · 3 Rust · Snapshot 2026-12-31
+Find an open-source library for post-quantum cryptography, migration planning or quantum-inspired optimisation. Each package links to its source, a specific release and the guide for that release family.
 
-Choose a task, then use the package link for its source, the version for its registry or the guide for examples and limits.
+[Browse packages](#browse-by-task) · [Try the signature lab](https://pqblocks.org/tools/signature-lab/) · [Recipes](https://docs.pqblocks.org/recipes/) · [Use the JSON](#use-the-data) · [Report an error](CONTRIBUTING.md)
 
-[Download JSON](packages.json) · [Browse recipes](https://docs.pqblocks.org/recipes/) · [Suggest a correction](CONTRIBUTING.md)
+![47 packages on 2026-12-31, including 37 Python, 7 npm and 3 Rust distributions. Each row shows one task area.](packages.svg)
 
-## Where to start
+## Start with a question
 
-| Task | Packages |
-| --- | ---: |
-| [Find cryptography, compare inventories or prepare evidence.](#migration--readiness) | 13 |
-| [Use post-quantum primitives, tokens and file formats.](#pq-cryptography) | 11 |
-| [Work with protocols and encodings across applications.](#interoperability) | 7 |
-| [Check data formats, certificates and test vectors.](#conformance) | 6 |
-| [Model optimisation problems and compare solvers with classical baselines.](#quantum-inspired) | 10 |
+| What do you need to know? | Install a snapshot release | Example and limits |
+| --- | --- | --- |
+| Where does our code mention cryptography? | `python -m pip install pqblocks-scan==0.1.0` | [Review source matches](https://docs.pqblocks.org/packages/scan/) |
+| Did a signed release message change? | `npm install --save-exact @pqblocks/post-quantum-verify@0.1.0` | [Verify a signature](https://docs.pqblocks.org/packages/post-quantum-verify/) |
+| Which key exchange did rustls negotiate? | `cargo add pqblocks-tls-evidence@=0.1.0` | [Read the connection state](https://docs.pqblocks.org/packages/rust/tls-evidence/) |
+
+For the JavaScript example, [change one byte in the browser](https://pqblocks.org/tools/signature-lab/) or [edit the verifier on StackBlitz](https://stackblitz.com/github/PQBlocks/post-quantum-verify/tree/main/examples/signature-lab). The lab uses the optional Noble backend. Check the guide for native runtime requirements.
+
+## Browse by task
+
+| Task | Python · PyPI | JavaScript · npm | Rust · crates.io | Total |
+| --- | ---: | ---: | ---: | ---: |
+| [Find cryptography, compare inventories or prepare evidence.](#migration--readiness) | 9 | 3 | 1 | **13** |
+| [Use post-quantum primitives, tokens and file formats.](#pq-cryptography) | 9 | 1 | 1 | **11** |
+| [Work with protocols and encodings across applications.](#interoperability) | 6 | 0 | 1 | **7** |
+| [Check data formats, certificates and test vectors.](#conformance) | 3 | 3 | 0 | **6** |
+| [Model optimisation problems and compare solvers with classical baselines.](#quantum-inspired) | 10 | 0 | 0 | **10** |
 
 A CBOM is a cryptographic bill of materials. QUBO stands for quadratic unconstrained binary optimisation. The optimisation section includes classical comparison methods.
 
@@ -92,7 +102,9 @@ A CBOM is a cryptographic bill of materials. QUBO stands for quadratic unconstra
 
 ## Use the data
 
-The JSON contains exact distribution names, versions, ecosystems, task areas, descriptions and links. Pin a commit for reproducible use.
+![Each indexed package links to source code, a release and documentation.](workflow.svg)
+
+[packages.json](packages.json) contains the distribution name, version, ecosystem, task area, description and links for every row. Pin a commit for reproducible use. To list npm packages from a local checkout, run the following command.
 
 ```sh
 python3 -c 'import json; print([p["name"] for p in json.load(open("packages.json"))["packages"] if p["ecosystem"] == "npm"])'
