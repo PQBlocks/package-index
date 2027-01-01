@@ -78,7 +78,7 @@ def chart(data):
     packages = data["packages"]
     counts = Counter(p["ecosystem"] for p in packages)
     space = min(33, 425 / max(Counter(p["area"] for p in packages).values()))
-    lines = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 338" role="img" aria-labelledby="title desc">
+    lines = ['''<svg xmlns="http://www.w3.org/2000/svg" width="880" height="338" viewBox="0 0 880 338" role="img" aria-labelledby="title desc">
   <title id="title">PQBlocks package index</title>
   <desc id="desc">Each mark is one package. Squares are Python, circles are npm, and diamonds are Rust. The README table gives the exact counts.</desc>
   <style>
